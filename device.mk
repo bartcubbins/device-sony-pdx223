@@ -55,13 +55,6 @@ PRODUCT_PACKAGES += \
     FrameworkOverlayPDX223 \
     SystemUIOverlayPDX223
 
-# Device Init
-PRODUCT_PACKAGES += \
-    fstab.pdx223 \
-    ramdisk-fstab.pdx223 \
-    init.recovery.pdx223 \
-    init.pdx223
-
 # Telephony Packages (AOSP)
 PRODUCT_PACKAGES += \
     InCallUI \
